@@ -1,0 +1,13 @@
+{
+  "name": "spouts-traders-landing",
+  "version": "1.0.0",
+  "description": "Spout’s (Traders) responsive landing with crystal red theme and animated visuals.",
+  "scripts": {
+    "start": "live-server .",
+    "build": "echo \"Static front-end build\""
+  },
+  "author": "Spout’s (Traders)",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
